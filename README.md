@@ -2,6 +2,11 @@
 
 [<img src="figures/teaser.png" alt="teaser" width="600"/>](https://arxiv.org/abs/2310.02642)
 
+## Documentation | 文档
+
+- [English Architecture Documentation](models/GET.py)
+- [中文架构文档](docs/ARCHITECTURE_ZH.md) - 详细的技术架构说明
+
 ## Installations
 ```Bash 
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117
